@@ -68,13 +68,15 @@ If the nodes are not clickable in your viewer (GitHub sometimes disables Mermaid
 | 5 | [04 Neural ODEs](04-neural-odes/) | [Chen+ 2018] Neural ODE · [Wiewel+ 2019] Latent-space physics | |
 | 6 | [05 Graph neural networks](05-graph-neural-networks/) | [Sanchez-Gonzalez+ 2020] GNS · [Allen+ 2022] Physical design with learned simulators | [`gnn/`](05-graph-neural-networks/gnn/): GNS on three colliding balls |
 | 7 | [06 Neural operators](06-neural-operators/) | [Li+ 2020] FNO · [Wu+ 2024] Transolver | [`fno/`](06-neural-operators/fno/): FNO on Burgers' equation in 1D and 2D, every tensor visualised · [`transolver/`](06-neural-operators/transolver/): Transolver on a point cloud of an L-shaped plate with a hole |
-| 8 | [07 Transformers](07-transformers/) | [Holzschuh+ 2025] PDE-Transformer | |
+| 8 | [07 Transformers](07-transformers/) | [Holzschuh+ 2025] PDE-Transformer · [Wang+ 2026] WorldParticle | [`worldparticle/`](07-transformers/worldparticle/): predictor + transformer corrector on 2D jelly and sand particles |
 | 10 | [10 Generative structure prediction](10-generative-structure-prediction/) | [Abramson+ 2024] AlphaFold 3 | [`alphafold3/`](10-generative-structure-prediction/alphafold3/): Pairformer + diffusion on a 2D chain with a ligand, against an AF2-style regression head |
 | 11 | [08 Reconstructing physics](08-reconstructing-physics/) | [Li+ 2023] PAC-NeRF | |
 | all | [09 One PDE, many ways](09-one-pde-many-ways/) | cross-topic: 1D viscous Burgers solved with the methods of 01–07 | [`notebooks/`](09-one-pde-many-ways/notebooks/one_pde_many_ways.ipynb): spectral solver, adjoint inverse problems, PINN, POD-Galerkin, latent neural ODE, GNS, FNO and Transolver on the same data, compared |
 
-Week 1 is the course introduction, Weeks 9 and 12 have no paper listed yet ("TBD" or project milestones), and
-Week 13 is final presentations. The optional textbook is Brunton & Kutz, *Data-Driven Science and Engineering:
+Week 1 is the course introduction, Weeks 9 and 12 are project milestones, and Week 13 is final presentations.
+Two papers were assigned in class (via Slack) rather than in the schedule sheet: Transolver (Week 7, Reading 2)
+and WorldParticle (Week 8). AlphaFold 3 fills the Week 10 slot that the sheet still marks "TBD".
+Last checked against the schedule sheet on 2026-12-02: all 13 readings it lists are covered. The optional textbook is Brunton & Kutz, *Data-Driven Science and Engineering:
 Machine Learning, Dynamical Systems, and Control*.
 
 ## The thread through the course: what is being learned?
