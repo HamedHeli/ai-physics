@@ -74,8 +74,8 @@ If the nodes are not clickable in your viewer (GitHub sometimes disables Mermaid
 | all | [09 One PDE, many ways](09-one-pde-many-ways/) | cross-topic: 1D viscous Burgers solved with the methods of 01–07 | [`notebooks/`](09-one-pde-many-ways/notebooks/one_pde_many_ways.ipynb): spectral solver, adjoint inverse problems, PINN, POD-Galerkin, latent neural ODE, GNS, FNO and Transolver on the same data, compared |
 
 Week 1 is the course introduction, Weeks 9 and 12 are project milestones, and Week 13 is final presentations.
-Two papers were assigned in class (via Slack) rather than in the schedule sheet: Transolver (Week 7, Reading 2)
-and WorldParticle (Week 8). AlphaFold 3 fills the Week 10 slot that the sheet still marks "TBD".
+Two papers were assigned outside the schedule sheet: Transolver (Week 7, Reading 2)
+and WorldParticle (presented alongside the transformer week). AlphaFold 3 fills the Week 10 slot that the sheet still marks "TBD".
 Last checked against the schedule sheet on 2026-12-02: all 13 readings it lists are covered. The optional textbook is Brunton & Kutz, *Data-Driven Science and Engineering:
 Machine Learning, Dynamical Systems, and Control*.
 
